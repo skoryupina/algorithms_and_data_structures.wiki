@@ -27,6 +27,7 @@ The tree itself only needs a root node (it's kind of Linked List only needs a he
 * parent
 * left child 
 * right child
+
 P.S. general tree'll have a list of nodes
 
 ```
