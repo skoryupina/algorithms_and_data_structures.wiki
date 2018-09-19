@@ -29,4 +29,21 @@ Caching is required when boxing an int or short value between -128 and 127, a ch
 
 It is clearer and cleaner to use `equals` rather then == to compare values of reference type.
 
+## Generic Methods and Varargs
+
+Ex. method that recieves an array and transforms it to list
+```
+class Lists {
+   public static List<T> toList(T[] arr){
+     List<T> arrayList = new ArrayList<T>();
+     for (T element : arr){
+       arrayList.add(element);
+     }
+     return arrayList;
+   }
+}
+```
+
+
+
 
